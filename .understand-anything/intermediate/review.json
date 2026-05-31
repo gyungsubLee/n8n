@@ -1,0 +1,23 @@
+{
+  "issues": [],
+  "warnings": [],
+  "stats": {
+    "totalNodes": 18648,
+    "totalEdges": 37961,
+    "totalLayers": 10,
+    "tourSteps": 6,
+    "nodeTypes": {
+      "module": 10,
+      "file": 14993,
+      "config": 3264,
+      "document": 273,
+      "service": 16,
+      "pipeline": 85,
+      "resource": 7
+    },
+    "edgeTypes": {
+      "contains": 18638,
+      "imports": 19323
+    }
+  }
+}

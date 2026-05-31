@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "baseBranch": "working-tree",
+  "generatedAt": "2026-05-31T05:39:33Z",
+  "changedFiles": [
+    "docs/superpowers/plans/2026-05-31-skill-md-to-n8n-workflow-converter.md",
+    "docs/superpowers/specs/2026-05-31-skill-md-to-n8n-agent-integration-design.md"
+  ],
+  "changedNodeIds": [],
+  "affectedNodeIds": []
+}
